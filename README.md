@@ -1,5 +1,8 @@
 # NoteNest — AI-Powered Study Workspace
 
+🌐 **Live Demo:** [NoteNest](https://note-nest-ten-cyan.vercel.app/)
+
+
 > Turn dense lecture PDFs into structured study notes, real PowerPoint (.pptx) decks, flashcards, quizzes, and grounded AI answers with clickable page citations — built on a **₹0 free-tier stack**.
 
 ---
